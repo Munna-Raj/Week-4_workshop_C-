@@ -1,0 +1,4 @@
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Task1\obj\Debug\net9.0\Task1.GeneratedMSBuildEditorConfig.editorconfig
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Task1\obj\Debug\net9.0\Task1.AssemblyInfoInputs.cache
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Task1\obj\Debug\net9.0\Task1.AssemblyInfo.cs
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Task1\obj\Debug\net9.0\Task1.csproj.CoreCompileInputs.cache

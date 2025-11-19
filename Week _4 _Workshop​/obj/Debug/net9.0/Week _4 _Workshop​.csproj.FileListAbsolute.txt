@@ -1,0 +1,14 @@
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Week _4 _Workshop​\bin\Debug\net9.0\Week _4 _Workshop​.exe
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Week _4 _Workshop​\bin\Debug\net9.0\Week _4 _Workshop​.deps.json
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Week _4 _Workshop​\bin\Debug\net9.0\Week _4 _Workshop​.runtimeconfig.json
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Week _4 _Workshop​\bin\Debug\net9.0\Week _4 _Workshop​.dll
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Week _4 _Workshop​\bin\Debug\net9.0\Week _4 _Workshop​.pdb
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Week _4 _Workshop​\obj\Debug\net9.0\Week _4 _Workshop​.GeneratedMSBuildEditorConfig.editorconfig
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Week _4 _Workshop​\obj\Debug\net9.0\Week _4 _Workshop​.AssemblyInfoInputs.cache
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Week _4 _Workshop​\obj\Debug\net9.0\Week _4 _Workshop​.AssemblyInfo.cs
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Week _4 _Workshop​\obj\Debug\net9.0\Week _4 _Workshop​.csproj.CoreCompileInputs.cache
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Week _4 _Workshop​\obj\Debug\net9.0\Week _4 _Workshop​.dll
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Week _4 _Workshop​\obj\Debug\net9.0\refint\Week _4 _Workshop​.dll
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Week _4 _Workshop​\obj\Debug\net9.0\Week _4 _Workshop​.pdb
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Week _4 _Workshop​\obj\Debug\net9.0\Week _4 _Workshop​.genruntimeconfig.cache
+D:\IIC final year\dotnet\WEEK 3\Week _4 _Workshop​\Week _4 _Workshop​\obj\Debug\net9.0\ref\Week _4 _Workshop​.dll
